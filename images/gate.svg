@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20">
+  <!-- البوابة اليسرى -->
+  <path d="M5 5.5h1.5a1 1 0 0 1 .4.1l2.5 1a1 1 0 0 1 .6.9v5a1 1 0 0 1-.6.9l-2.5 1V16H5V5.5z" 
+        fill="hsl(210, 20%, 58%)" stroke="white" stroke-width="1.2"/>
+  
+  <!-- البوابة اليمنى -->
+  <path d="M15 5.5h-1.5a1 1 0 0 0-.4.1l-2.5 1a1 1 0 0 0-.6.9v5a1 1 0 0 0 .6.9l2.5 1V16H15V5.5z" 
+        fill="hsl(210, 20%, 58%)" stroke="white" stroke-width="1.2"/>
+  
+  <!-- الخطوط العمودية -->
+  <path d="M7 7v3M8 7v3M12 7v3M13 7v3" stroke="white" stroke-width="1"/>
+  
+  <!-- القاعدة -->
+  <path d="M4 16h12" stroke="hsl(210, 20%, 58%)" stroke-width="2"/>
+</svg>
